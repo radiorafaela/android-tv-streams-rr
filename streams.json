@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "audio": {
+    "enabled": true,
+    "url": "https://server.streamcasthd.com/8196/stream"
+  },
+  "video": {
+    "enabled": true,
+    "format": "hls",
+    "url": "https://tv.streamcasthd.com:3215/live/radiorafaelalive.m3u8"
+  }
+}
